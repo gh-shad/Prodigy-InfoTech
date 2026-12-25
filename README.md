@@ -33,7 +33,6 @@ Throughout this internship, I aim to improve my understanding of:
 ## 🤝 Connect with Me
 
 📧 Email: crescent.shadhil@gmail.com  
-🔗 LinkedIn: [linkedin.com/in/mohamed-shadhil-a52083374](https://www.linkedin.com/in/mohamed-shadhil-a52083374) 
 🐙 GitHub: [github.com/gh-shad/Prodigy-InfoTech](https://github.com/gh-shad/Prodigy-InfoTech)
 
 ---
